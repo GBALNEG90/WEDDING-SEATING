@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wedding Seating Plan - Fortit & Orillana</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #fdfdfd;
+      color: #333;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #b76e79;
+    }
+    .controls {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+    input, select {
+      padding: 8px;
+      font-size: 14px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+    th, td {
+      padding: 10px;
+      border: 1px solid #ddd;
+      text-align: left;
+    }
+    th {
+      background: #f7e7eb;
+      color: #5a2a2d;
+    }
+    tr:nth-child(even) {
+      background: #fafafa;
+    }
+    tr:hover {
+      background: #f1f1f1;
+    }
+  </style>
+</head>
+<body>
+  <h1>Wedding Seating Plan<br>Fortit & Orillana</h1>
+
+  <div class="controls">
+    <input type="text" id="searchInput" placeholder="Search by name...">
+    <select id="tableFilter">
+      <option value="">Filter by table</option>
+      <option value="VIP 1">VIP 1</option>
+      <option value="VIP 2">VIP 2</option>
+      <option value="VIP 3">VIP 3</option>
+      <option value="VIP 4">VIP 4</option>
+      <option value="VIP 5">VIP 5</option>
+      <option value="VIP 6 upto VIP 7">VIP 6 upto VIP 7</option>
+    </select>
+  </div>
+
+  <table id="seatingTable">
+    <thead>
+      <tr>
+        <th>Role</th>
+        <th>Name</th>
+        <th>Table Number</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Parents of the Groom</td><td>Exequiel G. Fortit</td><td>VIP 1</td></tr>
+      <tr><td>Parents of the Groom</td><td>Soylen L. Sahibul</td><td>VIP 1</td></tr>
+      <tr><td>Parents of the Bride</td><td>Alexander B. Orillana</td><td>VIP 2</td></tr>
+      <tr><td>Parents of the Bride</td><td>Geraldine B. Barba</td><td>VIP 2</td></tr>
+      <tr><td>Principal Sponsor</td><td>Daylinda Zendon & Felix A. Garan</td><td>VIP 1</td></tr>
+      <tr><td>Principal Sponsor</td><td>Guindolyn F. Sombilon & Jose Dicen</td><td>VIP 1</td></tr>
+      <tr><td>Principal Sponsor</td><td>Mira Luna Khu & Samuel Khu</td><td>VIP 1</td></tr>
+      <tr><td>Principal Sponsor</td><td>Emma I. Plantilla & Leoxii n. Plantilla</td><td>VIP 1</td></tr>
+      <tr><td>Principal Sponsor</td><td>Pamela B. Alfarero & Julio Carmel P. Alfarero Jr.</td><td>VIP 2</td></tr>
+      <tr><td>Principal Sponsor</td><td>Janice Fortit & Orlando Fortit</td><td>VIP 2</td></tr>
+      <tr><td>Principal Sponsor</td><td>Racquel Tan & Kenneth James B. Tan</td><td>VIP 2</td></tr>
+      <tr><td>Candle Sponsor</td><td>Jessa B. Culinan</td><td>VIP 3</td></tr>
+      <tr><td>Candle Sponsor</td><td>Darrel Paul B. Culinan</td><td>VIP 3</td></tr>
+      <tr><td>Veil Sponsor</td><td>Jurinda Barba</td><td>VIP 3</td></tr>
+      <tr><td>Veil Sponsor</td><td>Gerald B. Orillana</td><td>VIP 3</td></tr>
+      <tr><td>Cord Sponsor</td><td>Mia Fe P. Manuel</td><td>VIP 3</td></tr>
+      <tr><td>Cord Sponsor</td><td>Jobriend P. Manuel</td><td>VIP 3</td></tr>
+      <tr><td>Best Man</td><td>Mark Angel C. Fortich</td><td>VIP 4</td></tr>
+      <tr><td>Groomsman</td><td>John Vincent Barba</td><td>VIP 4</td></tr>
+      <tr><td>Groomsman</td><td>Ariel Barba</td><td>VIP 4</td></tr>
+      <tr><td>Groomsman</td><td>Lovis Philippe Khu</td><td>VIP 4</td></tr>
+      <tr><td>Groomsman</td><td>Kenneth Fortich</td><td>VIP 4</td></tr>
+      <tr><td>Groomsman</td><td>Adrian C. Fortich</td><td>VIP 4</td></tr>
+      <tr><td>Groomsman</td><td>Nico Fortich</td><td>VIP 4</td></tr>
+      <tr><td>Maid of Honor</td><td>Kathlen B. Orillana</td><td>VIP 5</td></tr>
+      <tr><td>Bridesmaid</td><td>Arianne Marie S. Fortich</td><td>VIP 5</td></tr>
+      <tr><td>Bridesmaid</td><td>Ella Cabalit</td><td>VIP 5</td></tr>
+      <tr><td>Bridesmaid</td><td>Cathy Barba</td><td>VIP 5</td></tr>
+      <tr><td>Bridesmaid</td><td>Carla Barba</td><td>VIP 5</td></tr>
+      <tr><td>Bridesmaid</td><td>Sam Trisha O. Khu</td><td>VIP 5</td></tr>
+      <tr><td>Bridesmaid</td><td>Honey Grace Fortich</td><td>VIP 5</td></tr>
+      <tr><td>Ring Bearer</td><td>Aries Jhon O. Sojor</td><td>VIP 3</td></tr>
+      <tr><td>Bible Bearer</td><td>Elli Brayden F. Ciano</td><td>VIP 3</td></tr>
+      <tr><td>Coin Bearer</td><td>CJ Lacson</td><td>VIP 3</td></tr>
+      <tr><td>Flower Girl</td><td>Barbie Joy Cedron</td><td>VIP 6 upto VIP 7</td></tr>
+      <tr><td>Flower Girl</td><td>Niech Courtney S. Frondoza</td><td>VIP 6 upto VIP 7</td></tr>
+      <tr><td>Flower Girl</td><td>Niech Steven S. Frondoza</td><td>VIP 6 upto VIP 7</td></tr>
+      <tr><td>Flower Girl</td><td>Gabrielle Kate P. Manuel</td><td>VIP 6 upto VIP 7</td></tr>
+      <tr><td>Flower Girl</td><td>Nina Allysa Fortit</td><td>VIP 6 upto VIP 7</td></tr>
+      <tr><td>Flower Girl</td><td>Samantha June Fortit</td><td>VIP 6 upto VIP 7</td></tr>
+      <tr><td>Flower Girl</td><td>Krystal Margarette Fortit</td><td>VIP 6 upto VIP 7</td></tr>
+      <tr><td>Flower Girl</td><td>Trixie Jane Callao</td><td>VIP 6 upto VIP 7</td></tr>
+    </tbody>
+  </table>
+
+  <script>
+    const searchInput = document.getElementById("searchInput");
+    const tableFilter = document.getElementById("tableFilter");
+    const table = document.getElementById("seatingTable").getElementsByTagName("tbody")[0];
+
+    function filterTable() {
+      const searchValue = searchInput.value.toLowerCase();
+      const filterValue = tableFilter.value;
+      for (let row of table.rows) {
+        const nameCell = row.cells[1].textContent.toLowerCase();
+        const tableCell = row.cells[2].textContent;
+        const matchesSearch = nameCell.includes(searchValue);
+        const matchesFilter = !filterValue || tableCell === filterValue;
+        row.style.display = matchesSearch && matchesFilter ? "" : "none";
+      }
+    }
+
+    searchInput.addEventListener("keyup", filterTable);
+    tableFilter.addEventListener("change", filterTable);
+  </script>
+</body>
+</html>
